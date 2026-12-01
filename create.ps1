@@ -26,7 +26,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 # -- Template constants -------------------------------------------------------
-$TEMPLATE_ZIP_URL            = "https://s3-sgn10.fptcloud.com/gtalk-public/miniapp/gtalk-create-miniapp-template.zip"
+$TEMPLATE_ZIP_URL            = "https://s3-hcm04.fptcloud.com/gtalk-public/miniapp/gtalk-create-miniapp-template.zip"
 $TEMPLATE_MODULE             = "gitlab.ghn.vn/fe-mobile-platform/gtalk-miniapps/gtalk-create-miniapp"
 $TEMPLATE_MODULE_PREFIX      = "gitlab.ghn.vn/fe-mobile-platform/gtalk-miniapps"
 $TEMPLATE_REPO_NAME          = "gtalk-create-miniapp"
